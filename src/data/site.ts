@@ -7,7 +7,7 @@ export const lead =
   'I build privacy-first apps and the self-hosted plumbing behind them, for people who would rather keep their data close.';
 
 export const bio =
-  'I build websites and apps with byteclub, a small Swiss software studio, and spend my spare time on side projects that keep data on your device or your own server. Apps are TypeScript and React Native, services are Go, and Swift and Rust come in where things need to be native. Next up: getting Interlock ready for other people to use.';
+  'I build websites and apps for a living, and spend my spare time on side projects that keep data on your device or your own server. Apps are TypeScript and React Native, services are Go, and Swift and Rust come in where things need to be native. Next up: getting Interlock ready for other people to use.';
 
 export const email: string | null = null; // e.g. 'hello@andycodes.dev'
 
@@ -27,17 +27,9 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    name: 'byteclub',
-    type: 'Studio',
-    description: 'Small Swiss software studio: websites, web and mobile apps, internal tools and careful AI features.',
-    color: 'coral',
-    accent: 'amber',
-    liveUrl: 'https://byteclub.ch',
-  },
-  {
     name: 'Interlock',
     type: 'Release security',
-    description: 'Release gate by byteclub: every build must agree, and nothing is signed or deployed until it is approved on a phone.',
+    description: 'Release gate: every build must agree, and nothing is signed or deployed until it is approved on a phone.',
     color: 'teal',
     accent: 'lilac',
   },
